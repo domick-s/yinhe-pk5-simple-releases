@@ -1,11 +1,11 @@
 {
-  "version": "3.3.3",
-  "notes": "修复已知问题",
-  "pub_date": "2026-11-30T01:51:22.340Z",
+  "version": "3.3.6",
+  "notes": "1、增加回水发放回复\n2、修复下单偶发性的bug\n3、优化订单处理引擎",
+  "pub_date": "2026-11-30T08:47:36.420Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://pk5-simple-updates.dev-forge.one/releases/3.3.3/windows-x86_64/yinhe-3.3.3-windows-x86_64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTEl5bkdKMlY0VnZTRkcwTi9JZGdGSnAzYnkxcFduUlFvdVk2Y2xsTitmK3ZyQi9kYU9nYzgzejlJQVRvOEF2NmlRVmw2LzV1dkZPU0hHbnNySTZDUFNQZXJubVFYZndzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDAzNzkyCWZpbGU65YyX5p6B5pifNeeQg+WKqeaJi18zLjMuM194NjQtc2V0dXAuZXhlCktSQmp0NmJYM0ZxanY5cnR1UG4xcmZDRXhUdjhOY204WGRkcnVQaGEyYlB4RDFxa1VuYVVGdTlPWXpIWThLNGRQeXUxL0ZWN0pTNzE4OE1IbHFaS0FnPT0K"
+      "url": "https://pk5-simple-updates.dev-forge.one/releases/3.3.6/windows-x86_64/yinhe-3.3.6-windows-x86_64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTEl5bkdKMlY0VnBOemoySlRyVjJETFFnS2ZJNDdjYjRZaFhpWFgvUlIxNm1ZRklVUlBrT0pBTFF6ZUxiSzJ5bkdNSTY2dTh2aE9oM0lqbWNHaWZxYXhtWElTV1U4cndBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDI4Mzk5CWZpbGU65YyX5p6B5pifNeeQg+WKqeaJi18zLjMuNl94NjQtc2V0dXAuZXhlCnM5dFNHYlEzZ0wzZHB4T3FFYzJsQjlXQ1F4MHlERmdPWG9WYUVCSm1SRWNUSUtJeTJPUEZpUW90bVhCVWhBV1dlZVFWUkxINGdnblVMa3p4aDZOVkJnPT0K"
     }
   }
 }
