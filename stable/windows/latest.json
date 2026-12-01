@@ -1,11 +1,11 @@
 {
-  "version": "3.3.6",
-  "notes": "1、增加回水发放回复\n2、修复下单偶发性的bug\n3、优化订单处理引擎",
-  "pub_date": "2026-11-30T08:47:36.420Z",
+  "version": "3.3.7",
+  "notes": "报表结算，自动回水模式时间改为北京时间6点",
+  "pub_date": "2026-12-01T03:05:36.305Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://pk5-simple-updates.dev-forge.one/releases/3.3.6/windows-x86_64/yinhe-3.3.6-windows-x86_64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTEl5bkdKMlY0VnBOemoySlRyVjJETFFnS2ZJNDdjYjRZaFhpWFgvUlIxNm1ZRklVUlBrT0pBTFF6ZUxiSzJ5bkdNSTY2dTh2aE9oM0lqbWNHaWZxYXhtWElTV1U4cndBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDI4Mzk5CWZpbGU65YyX5p6B5pifNeeQg+WKqeaJi18zLjMuNl94NjQtc2V0dXAuZXhlCnM5dFNHYlEzZ0wzZHB4T3FFYzJsQjlXQ1F4MHlERmdPWG9WYUVCSm1SRWNUSUtJeTJPUEZpUW90bVhCVWhBV1dlZVFWUkxINGdnblVMa3p4aDZOVkJnPT0K"
+      "url": "https://pk5-simple-updates.dev-forge.one/releases/3.3.7/windows-x86_64/yinhe-3.3.7-windows-x86_64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTEl5bkdKMlY0VnZPTVd1WFpROGIyNFFaMWhFbUpZQkZ5dGVybmhwMUVyNyszN3kxeW1CMkNLMlpsSkJjKzN2c1JsS1BraE42U21iOUhUd0psZktDcWl6VzNJV0dmVEFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDk0NjA2CWZpbGU65YyX5p6B5pifNeeQg+WKqeaJi18zLjMuN194NjQtc2V0dXAuZXhlCndUeEJDMXRUenM2UitpUWtMTnZkbGJncXhJTTdlcDBrUFUzYnUvc1J5TjA0ZHBHSUZhazZUWWtialZjd3QzTjh4K0pkU1kzMXlvN1dBWXcycVRyS0FRPT0K"
     }
   }
 }
