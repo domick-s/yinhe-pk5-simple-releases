@@ -1,11 +1,11 @@
 {
-  "version": "3.3.8",
-  "notes": "修复已知问题",
-  "pub_date": "2026-12-01T12:59:33.884Z",
+  "version": "3.3.11",
+  "notes": "1、修复转账上分问题\n2、修复定时回水通知的问题\n3、优化下单问题\n4、优化下单分隔符容错率\n5、本次更新需要重登微信",
+  "pub_date": "2026-12-02T20:11:58.538Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://pk5-simple-updates.dev-forge.one/releases/3.3.8/windows-x86_64/yinhe-3.3.8-windows-x86_64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTEl5bkdKMlY0Vm92MHdranZIK3EydHVlUkE0UGdQK0gvRlFhVmEwMkVOSnVWR2ttQ2pmLzRCSXFWQW94U2JEenJhZWh2U2VCYWJMMUcyQVVYT2hJa2VUUW81eE1SdXdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTMwMzAxCWZpbGU65YyX5p6B5pifNeeQg+WKqeaJi18zLjMuOF94NjQtc2V0dXAuZXhlCmxrVkVqZDRyN3htRk93L0hIZ21lV2w2YW0yZSthY0hwTE85TjlYSTdCL3ZUS0V2YUZUVGtoSk1VRXQyUjVvdS8razZ4WTk2Rjd1eDNUT1M2QUNRS0J3PT0K"
+      "url": "https://pk5-simple-updates.dev-forge.one/releases/3.3.11/windows-x86_64/yinhe-3.3.11-windows-x86_64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTEl5bkdKMlY0VnVUVWlLZWs3NTJYT0x1citoUlNIQU9WeXhFcDEvbE9xVytkUVl2SllmUWxnL25Hc3hFRUdDaDNGaHlmT054T1JNWlBMcDN3eXo4aTllVkRoR0Q2TkE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjQyMjkzCWZpbGU65YyX5p6B5pifNeeQg+WKqeaJi18zLjMuMTFfeDY0LXNldHVwLmV4ZQpWbURNbDFtNmxyK2R0UDVmQm1ZQWEvZ1NTRU1aYTZrWlFhTmRnRnFscExFRWlKOVhBZnMrdkk0OHdTQ3EvUWNvbkpaUXNiNU5XUHZyU1VOOFZUYi9EZz09Cg=="
     }
   }
 }
