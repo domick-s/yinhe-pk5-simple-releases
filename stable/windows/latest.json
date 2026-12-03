@@ -1,11 +1,11 @@
 {
-  "version": "3.3.11",
-  "notes": "1、修复转账上分问题\n2、修复定时回水通知的问题\n3、优化下单问题\n4、优化下单分隔符容错率\n5、本次更新需要重登微信",
-  "pub_date": "2026-12-02T20:11:58.538Z",
+  "version": "3.4.0",
+  "notes": "1、增加会员列表排序功能\n2、修复已知问题\n3、本次更新需要重登微信，更新后请点击「重新登录」",
+  "pub_date": "2026-12-03T22:04:00.953Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://pk5-simple-updates.dev-forge.one/releases/3.3.11/windows-x86_64/yinhe-3.3.11-windows-x86_64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTEl5bkdKMlY0VnVUVWlLZWs3NTJYT0x1citoUlNIQU9WeXhFcDEvbE9xVytkUVl2SllmUWxnL25Hc3hFRUdDaDNGaHlmT054T1JNWlBMcDN3eXo4aTllVkRoR0Q2TkE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjQyMjkzCWZpbGU65YyX5p6B5pifNeeQg+WKqeaJi18zLjMuMTFfeDY0LXNldHVwLmV4ZQpWbURNbDFtNmxyK2R0UDVmQm1ZQWEvZ1NTRU1aYTZrWlFhTmRnRnFscExFRWlKOVhBZnMrdkk0OHdTQ3EvUWNvbkpaUXNiNU5XUHZyU1VOOFZUYi9EZz09Cg=="
+      "url": "https://pk5-simple-updates.dev-forge.one/releases/3.4.0/windows-x86_64/yinhe-3.4.0-windows-x86_64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTEl5bkdKMlY0Vm9ETzBFZXIyeGg2WGdSMjRXTmFMZWtGbVpZbmFXSGlwRmdGV2x4Qnovb20yRXhzTzJGRUZUU3NqLzluUTRNVG9YOC92NTY5MUxNZ1lML0lXbnA1OEE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzM1NDI3CWZpbGU65YyX5p6B5pifNeeQg+WKqeaJi18zLjQuMF94NjQtc2V0dXAuZXhlCko5dlBialMyZ29Jc2Y0Uzg3Y2ZnQk1OT09WbXZ3ZCt1THhEOEd5c0N5SmU5blFTQklkUThCMmJLaGxtanFiME42WDh4TjIyWjFJRUFSaDJlT0QwTEFnPT0K"
     }
   }
 }
