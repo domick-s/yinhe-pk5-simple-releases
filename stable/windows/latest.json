@@ -1,11 +1,11 @@
 {
-  "version": "3.4.1",
-  "notes": "1、会员中心本期流水从当日总流水改为每期流水\n2、本次更新无需重启或重登微信",
-  "pub_date": "2026-12-04T07:02:25.250Z",
+  "version": "3.4.2",
+  "notes": "1、修复清流水回复不一致问题",
+  "pub_date": "2026-12-04T13:18:49.597Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://pk5-simple-updates.dev-forge.one/releases/3.4.1/windows-x86_64/yinhe-3.4.1-windows-x86_64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTEl5bkdKMlY0Vm5iMDUxclpOMW5aYU1NajYzcmhPR1FWNDdPalZ1Z1l4SGRVcjhlaFBWRUJyOGYreFIwKzNJZys2dmdDOWp1dk5FZ0dyYmVSUmVYbmJwcWdLM29od0FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzY3NzIyCWZpbGU65YyX5p6B5pifNeeQg+WKqeaJi18zLjQuMV94NjQtc2V0dXAuZXhlCm1zaC9FRnRzbURHUHRVQ29URjhkTkF3bGE3RExDQVUrRFZoZDVRa3Z5bWt3L3o3U1RHeDE5bFhCSkFtZGdNc2Y2TjUyb3FMU243c1VBbWxqUmNoaEJRPT0K"
+      "url": "https://pk5-simple-updates.dev-forge.one/releases/3.4.2/windows-x86_64/yinhe-3.4.2-windows-x86_64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTEl5bkdKMlY0VmdGVFkzbzBiQ1ZlTktMdlR3cTNUUVpkR2VJdFB1S3hocEhwSCtPU0VzZmYxM0s0cGZDVVNYbGs0dWZ5SGNxc3ZLYTNIR2JRWU9maTlERWpBV0FWZlFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzkwMzA3CWZpbGU65YyX5p6B5pifNeeQg+WKqeaJi18zLjQuMl94NjQtc2V0dXAuZXhlCkg4MmhHaEM2alJ2Nk5jYys5S1dFd1Z1NExWT2JWZ1ZBNVFHZEJ4S1kzWWh1eHlXeUw2YTFOeHZBL1NWRU96bjNNc2psbFFXRit5OHRkK0R2bXExS0NBPT0K"
     }
   }
 }
