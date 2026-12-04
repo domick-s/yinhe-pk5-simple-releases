@@ -1,11 +1,11 @@
 {
-  "version": "3.4.2",
-  "notes": "1、修复清流水回复不一致问题",
-  "pub_date": "2026-12-04T13:18:49.597Z",
+  "version": "3.4.3",
+  "notes": "本次更新属于底层优化，请在更新后重启软件并重新登录微信。\n\n1、优化结算引擎\n2、优化底层协议\n3、修复各类已知小 Bug",
+  "pub_date": "2026-12-04T23:34:01.598Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://pk5-simple-updates.dev-forge.one/releases/3.4.2/windows-x86_64/yinhe-3.4.2-windows-x86_64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTEl5bkdKMlY0VmdGVFkzbzBiQ1ZlTktMdlR3cTNUUVpkR2VJdFB1S3hocEhwSCtPU0VzZmYxM0s0cGZDVVNYbGs0dWZ5SGNxc3ZLYTNIR2JRWU9maTlERWpBV0FWZlFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzkwMzA3CWZpbGU65YyX5p6B5pifNeeQg+WKqeaJi18zLjQuMl94NjQtc2V0dXAuZXhlCkg4MmhHaEM2alJ2Nk5jYys5S1dFd1Z1NExWT2JWZ1ZBNVFHZEJ4S1kzWWh1eHlXeUw2YTFOeHZBL1NWRU96bjNNc2psbFFXRit5OHRkK0R2bXExS0NBPT0K"
+      "url": "https://pk5-simple-updates.dev-forge.one/releases/3.4.3/windows-x86_64/yinhe-3.4.3-windows-x86_64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTEl5bkdKMlY0Vm5paVlEUzFBM0FHZTdEMndXb0poTmdJbEx2TFZwRlN3ZVBkYVFXR3VhZWIyR0JmVndiZXlUbktxK29nbG5nSzBtYWVYSTFKOU9taGtycHJvRkFqMVFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDI3MjIxCWZpbGU65YyX5p6B5pifNeeQg+WKqeaJi18zLjQuM194NjQtc2V0dXAuZXhlCnZmQXU0NEl3MWdCdzU1b1llS2VCNlVDb2tkczE5UnZJV1ZsR1NIdFZRQWs0eTF0SHZVVVJvaG5CUS9VT0w4MGNZNkN5N1VzOGUxUGZ0UGZCZU5zWUNBPT0K"
     }
   }
 }
