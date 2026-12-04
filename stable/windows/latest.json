@@ -1,11 +1,11 @@
 {
-  "version": "3.4.0",
-  "notes": "1、增加会员列表排序功能\n2、修复已知问题\n3、本次更新需要重登微信，更新后请点击「重新登录」",
-  "pub_date": "2026-12-03T22:04:00.953Z",
+  "version": "3.4.1",
+  "notes": "1、会员中心本期流水从当日总流水改为每期流水\n2、本次更新无需重启或重登微信",
+  "pub_date": "2026-12-04T07:02:25.250Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://pk5-simple-updates.dev-forge.one/releases/3.4.0/windows-x86_64/yinhe-3.4.0-windows-x86_64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTEl5bkdKMlY0Vm9ETzBFZXIyeGg2WGdSMjRXTmFMZWtGbVpZbmFXSGlwRmdGV2x4Qnovb20yRXhzTzJGRUZUU3NqLzluUTRNVG9YOC92NTY5MUxNZ1lML0lXbnA1OEE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzM1NDI3CWZpbGU65YyX5p6B5pifNeeQg+WKqeaJi18zLjQuMF94NjQtc2V0dXAuZXhlCko5dlBialMyZ29Jc2Y0Uzg3Y2ZnQk1OT09WbXZ3ZCt1THhEOEd5c0N5SmU5blFTQklkUThCMmJLaGxtanFiME42WDh4TjIyWjFJRUFSaDJlT0QwTEFnPT0K"
+      "url": "https://pk5-simple-updates.dev-forge.one/releases/3.4.1/windows-x86_64/yinhe-3.4.1-windows-x86_64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTEl5bkdKMlY0Vm5iMDUxclpOMW5aYU1NajYzcmhPR1FWNDdPalZ1Z1l4SGRVcjhlaFBWRUJyOGYreFIwKzNJZys2dmdDOWp1dk5FZ0dyYmVSUmVYbmJwcWdLM29od0FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzY3NzIyCWZpbGU65YyX5p6B5pifNeeQg+WKqeaJi18zLjQuMV94NjQtc2V0dXAuZXhlCm1zaC9FRnRzbURHUHRVQ29URjhkTkF3bGE3RExDQVUrRFZoZDVRa3Z5bWt3L3o3U1RHeDE5bFhCSkFtZGdNc2Y2TjUyb3FMU243c1VBbWxqUmNoaEJRPT0K"
     }
   }
 }
