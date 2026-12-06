@@ -1,11 +1,11 @@
 {
-  "version": "3.4.6",
-  "notes": "1. 完善微信转账收款、到账核验、积分入账和回执的诊断日志，便于按转账单号排查。\n2. 收款提交后仍缺少到账凭证时，补查微信本地记录并记录结果。\n更新完成后请重启北极星，加载新版微信组件。",
-  "pub_date": "2026-12-06T02:36:14.405Z",
+  "version": "3.4.8",
+  "notes": "1. 改进微信转账到账核验，支持按转账单号补查，并在积分入账失败时重试。\n2. 增加微信私聊文本接收队列和漏收核对，供启用诊断时使用。",
+  "pub_date": "2026-12-06T06:01:54.294Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://pk5-simple-updates.dev-forge.one/releases/3.4.6/windows-x86_64/yinhe-3.4.6-windows-x86_64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTEl5bkdKMlY0Vm9GcUNBQkhsT0cxZlZhWHE5WjVUeU53dEEzejk3czRITGhCaDlub3BzWnREK1FISS9sOWJCRGMyQ2MyaDJ3R3pZQkNMTllVNGZvNVNRbkdrZzFzbmc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTI0NTU1CWZpbGU65YyX5p6B5pifNeeQg+WKqeaJi18zLjQuNl94NjQtc2V0dXAuZXhlCisvOXdyVnpsTE16RmU3Z3BmYnAza3p3M0RYRVovdENwZ29kSGcwMjFQUUg0V0JrTjNRWng4ZDZKS1dhVnFTMmg5amxJM2UwTllIT1FGZFg4dTh0WEJ3PT0K"
+      "url": "https://pk5-simple-updates.dev-forge.one/releases/3.4.8/windows-x86_64/yinhe-3.4.8-windows-x86_64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTEl5bkdKMlY0VnFVeHRVRVArbHlGZ3NXOXRkVUF6WUJlQS9wM3dZNDZWVk02a2liWUxzbGhYRGhxVVBhVFdxdkJsQmRoSityTDBTNjFsZTRzY2kzTGZiNExKd0Job2cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTM2ODk2CWZpbGU65YyX5p6B5pifNeeQg+WKqeaJi18zLjQuOF94NjQtc2V0dXAuZXhlCi9iSDQxd1JiQmpJTCtvcDBuZy9jZlMvejkxQ0xDbXI0YUtmREVRb0Z3aElTblovWTQyKzBHdVRoNUdiSWF1NTVwL2ZWMzhqWTZXV2l6WnBNa2dUd0FnPT0K"
     }
   }
 }
