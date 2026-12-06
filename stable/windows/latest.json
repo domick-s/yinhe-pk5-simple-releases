@@ -1,11 +1,11 @@
 {
-  "version": "3.4.5",
-  "notes": "1. 修复部分输入法字符导致的下单、下分及文字命令识别异常。\n2. 优化同一会员连续下单的回执顺序与失败重试，缩短地图和历史图回复等待。\n3. 改进微信授时同步、转账收款凭证核对及自动上分处理。\n4. 会员中心支持按微信备注搜索，管理员可在私聊发送「结回水」「结流水」。\n5. 禁止群内下单时，群内下单消息不受理、不回复。\n\n本次更新包含微信组件，请在安装后重启助手。若微信显示未连接，请点击「重登账号」。",
-  "pub_date": "2026-12-05T22:49:49.045Z",
+  "version": "3.4.6",
+  "notes": "1. 完善微信转账收款、到账核验、积分入账和回执的诊断日志，便于按转账单号排查。\n2. 收款提交后仍缺少到账凭证时，补查微信本地记录并记录结果。\n更新完成后请重启北极星，加载新版微信组件。",
+  "pub_date": "2026-12-06T02:36:14.405Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://pk5-simple-updates.dev-forge.one/releases/3.4.5/windows-x86_64/yinhe-3.4.5-windows-x86_64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTEl5bkdKMlY0VmpXT0kzMmgxQmFHSFplZU5FR1BUTVdkK2RENGJUYWhja1Yrc3pVN29hQ2hneGIxNndYUnB1dGFaYWRna3FaNzNCdEFsNHd5S1lFcHJ2MXRvWjcvQXdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTEwOTcxCWZpbGU65YyX5p6B5pifNeeQg+WKqeaJi18zLjQuNV94NjQtc2V0dXAuZXhlCnI2SEMwQy9oUGtQcmFYVTg2cWwyOXcwQWdEYkpFaE9BWHlJUW1mUGVQLzRlRG1qZW9WTTZhSWRnL0tFVkl5aHgraEcxUUN0akt4MWFaVEVxa2hIVkJRPT0K"
+      "url": "https://pk5-simple-updates.dev-forge.one/releases/3.4.6/windows-x86_64/yinhe-3.4.6-windows-x86_64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTEl5bkdKMlY0Vm9GcUNBQkhsT0cxZlZhWHE5WjVUeU53dEEzejk3czRITGhCaDlub3BzWnREK1FISS9sOWJCRGMyQ2MyaDJ3R3pZQkNMTllVNGZvNVNRbkdrZzFzbmc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTI0NTU1CWZpbGU65YyX5p6B5pifNeeQg+WKqeaJi18zLjQuNl94NjQtc2V0dXAuZXhlCisvOXdyVnpsTE16RmU3Z3BmYnAza3p3M0RYRVovdENwZ29kSGcwMjFQUUg0V0JrTjNRWng4ZDZKS1dhVnFTMmg5amxJM2UwTllIT1FGZFg4dTh0WEJ3PT0K"
     }
   }
 }
