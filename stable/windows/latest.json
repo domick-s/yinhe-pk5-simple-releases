@@ -1,11 +1,11 @@
 {
-  "version": "3.5.0",
-  "notes": "优化底层协议，安装更新后需重新登录微信",
-  "pub_date": "2026-12-08T11:33:24.133Z",
+  "version": "3.5.1",
+  "notes": "",
+  "pub_date": "2026-12-08T12:33:46.776Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://pk5-simple-updates.dev-forge.one/releases/3.5.0/windows-x86_64/yinhe-3.5.0-windows-x86_64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTEl5bkdKMlY0VnAva2RCelgzc1QzK1ZNZzhUdTBKc1JpVjR2SmQwVGF3bndFWFNIUlVUazhwc0xSaWZsRjZoeGZNeGZqM05HdXlsMllzWlkyK2lGMEhpQkwzNmR2SFFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzI5OTE4CWZpbGU65YyX5p6B5pifNeeQg+WKqeaJi18zLjUuMF94NjQtc2V0dXAuZXhlCnBNN0E5bmhQZEtpS2VEbGh3Qmw5Y0pKT1RWekNBWlNuRU1CNWJiYzFyTFBGYjNMRDhVckxQYlBmYkR0ZHNGeU5qUHM2SVF3bUlRYXpCRmtGdDlzOUJBPT0K"
+      "url": "https://pk5-simple-updates.dev-forge.one/releases/3.5.1/windows-x86_64/yinhe-3.5.1-windows-x86_64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTEl5bkdKMlY0Vm1OSTJUMkxKZVVrV0RuOFVkRGxQaXVTbEkyd08rWUk0TDBldWZIV3FIc251SzhwN2cyTXlnUUZPeWNqUkgwWlpEQnk5UTgvNmhDNFB1ODExelJEVlFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzMzNTM5CWZpbGU65YyX5p6B5pifNeeQg+WKqeaJi18zLjUuMV94NjQtc2V0dXAuZXhlCjhtV29pejVKZDdiZ1JGMk9lcU1PZmE5VVE2TitmSHZpTCthQ1pjMWNJb3liRTh2ekI2ZEVKQUJQdENjRnpCM2R6RmpqYVFpYWd4cTRMWTVLdmg0Y0RnPT0K"
     }
   }
 }
