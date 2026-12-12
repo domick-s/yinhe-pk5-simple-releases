@@ -1,11 +1,11 @@
 {
-  "version": "3.5.4",
+  "version": "3.5.9",
   "notes": "修复已知问题",
-  "pub_date": "2026-12-11T13:34:29.844Z",
+  "pub_date": "2026-12-12T16:27:38.550Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://pk5-simple-updates.dev-forge.one/releases/3.5.4/windows-x86_64/yinhe-3.5.4-windows-x86_64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTEl5bkdKMlY0VnZ4QlFCOE9sSkFSMEhvMjdRc3ZyUW9DTG5lN3I4K3diL1ZrOGIwaWtHenc3UWpWZnpFV2x6R3BtOW9PSnl5V2FGUEdWN2dOdHBubTB3dzBRTksvWVFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTk2Mzk3CWZpbGU65YyX5p6B5pifNeeQg+WKqeaJi18zLjUuNF94NjQtc2V0dXAuZXhlCnJsdUpBall0Q3VJcy9KbkJGNVZXQlhHQ0F0TExPaWtCL1VFTnphcnRmTjB6amFsK1EzRFY4TEIwcUF4WVZhMVJNZXJFWVRaM1YvSGduNTk0anJIQUNBPT0K"
+      "url": "https://pk5-simple-updates.dev-forge.one/releases/3.5.9/windows-x86_64/yinhe-3.5.9-windows-x86_64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTEl5bkdKMlY0Vmd5MWxtU2orVXk0Q2hwbS9WdHEyR21rdjBLcjNBV2tSRGdjeWwyZHdPdXBJU3YvM29CUUV2a2UxalliK0RWNnpmUGdibExFR1VpL3loa0loRFkzeEFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDkzMTQ0CWZpbGU65YyX5p6B5pifNeeQg+WKqeaJi18zLjUuOV94NjQtc2V0dXAuZXhlClVCeGFiVUMrYzRmQ2tDLzh1QUlKYzhCNE1RVWNINVdCMVF3MEtpd1dpWHZGem1EUGUxeWdPVElpT1J5bmVXazlHbTQvWnBtN3Q0YVhNU1lFTldMUERBPT0K"
     }
   }
 }
