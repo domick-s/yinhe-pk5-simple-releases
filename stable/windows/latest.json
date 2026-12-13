@@ -1,11 +1,11 @@
 {
-  "version": "3.5.10",
-  "notes": "修复已知问题",
-  "pub_date": "2026-12-13T07:52:21.185Z",
+  "version": "3.5.12",
+  "notes": "# 北极星5球助手 3.5.12\n\n- 收单期号和封盘判断统一使用本地开奖调度；外盘期次不再决定订单接收或提交。\n- 外盘期次后台轮询限定为已选游戏，每10秒观测一次；可重试的查期错误延迟3秒后最多重试一次。\n- 移除现金盘每批赔率查询前后的重复查期请求，降低外盘请求量。",
+  "pub_date": "2026-12-13T10:35:10.033Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://pk5-simple-updates.dev-forge.one/releases/3.5.10/windows-x86_64/yinhe-3.5.10-windows-x86_64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTEl5bkdKMlY0Vmd5UnJOVkpnalV0cUI2YmtjcUNQbFBUeENjbFNwUExZV3o5bGw5dHl1YmVtTURWZ2N5Tlk1UXc4a0RMZDN2R2dPYVBDMXdhRGRrWjRFZXkrc2x3TlFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTQ4MzQxCWZpbGU65YyX5p6B5pifNeeQg+WKqeaJi18zLjUuMTBfeDY0LXNldHVwLmV4ZQpjQmp0UmFUZ2hNcnBZZVlVSUYrdnZLckEyZSs1dXh5NmljeHVvOVFyWUMwTjBKSko1dEppVXNLZ0dCNEFjQlFYbFduTEVmbExlOVlGVXVuRmRMVWJBdz09Cg=="
+      "url": "https://pk5-simple-updates.dev-forge.one/releases/3.5.12/windows-x86_64/yinhe-3.5.12-windows-x86_64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTEl5bkdKMlY0Vm9jUUllelkxNjRpa2F3dzVZdnpOZTJCWnM5Z1ZrSG1HaExjTnFNK1NuT3YrZGpYNktCTmd3ekhOamp6TTA0Nm9zQmdOQko5aEFRMEZGRUZWUFZOZ2cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTU4Mzg2CWZpbGU65YyX5p6B5pifNeeQg+WKqeaJi18zLjUuMTJfeDY0LXNldHVwLmV4ZQpNbUdTcXNGU240VVBiTzVERTRlVHBUQlpXRDZiVUgwbXZQbk43V3hsMzlWSStZRVU5M0poT0dQaXlRbUNWWG93S2FBWm1qL0YzL3diekNlenVTTzRBQT09Cg=="
     }
   }
 }
